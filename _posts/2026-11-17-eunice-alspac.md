@@ -2,9 +2,10 @@
 title: How do heatwaves affect our health?
 category: media
 author: eunice-lo
-tag: Media
+tag: Video
 image: /assets/images/heat.jpg
 link: https://www.youtube.com/watch?v=GMiQLzF2OCQ
+paper: 10.1088/1748-9326/adcbc5
 excerpt: Eunice Lo explains how our everyday lives are impacted by changes in extreme weather, using data gathered from Children of the 90s participants.
 ---
 {% include youtube.html url="https://www.youtube.com/watch?v=GMiQLzF2OCQ" title="How do heatwaves affect our health?" %}
