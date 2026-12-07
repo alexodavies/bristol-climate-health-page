@@ -170,7 +170,7 @@
   authors:
   - Sabine Undorf
   - Asya Dimitrova
-  - Luke J. Harrington
+  - Luke Harrington
   - Gabriele C. Hegerl
   - Aglaé Jézéquel
   - Joyce Kimutai
@@ -178,15 +178,15 @@
   - Matthias Mengel
   - Sarah Perkins-Kirkpatrick
   - Rosa Pietroiusti
-  - Izidine Pinto
+  - Izidine  Pinto
   - Andrew Schurer
   - Paolo Scussolini
   - Sebastian Sippel
-  - Dáithí Stone
-  - Rupert Stuart-Smith
+  - Dáithí  Stone
+  - Rupert F. Stuart-Smith
   - Lukas Gudmundsson
   - Veronika Huber
-  - Felipe J. Colón-González
+  - Felipe Colón-González
   - Simon Dellicour
   - Diana Erazo
   - Erich Fischer
@@ -195,15 +195,15 @@
   - Ed Hawkins
   - Petra Holden
   - Gerbrand Koren
-  - Seppe Lampe
-  - Dann Mitchell
+  - Seppe  Lampe
+  - Daniel M. Mitchell
   - Lisa Murken
   - Mark New
   - Albert Nkwasa
-  - Sonia I. Seneviratne
+  - Sonia Seneviratne
   - Michael Wehner
-  - Wim Thiery
-  journal: Nature Reviews Earth & Environment
+  - 'Wim Thiery '
+  journal: Nature Reviews Earth and Environment
   year: 2026
   doi: 10.1038/s43017-026-00798-8
   orcids:
@@ -375,6 +375,26 @@
   positions:
     0000-0002-7389-7272: 2
   date: '2026-02-25'
+- title: The impact of Arctic sea-ice loss on winter weather in the British Isles
+  authors:
+  - Stephanie Hay
+  - Ed Blockley
+  - Jennifer Catto
+  - Helene Hewitt
+  - Y. T. Eunice Lo
+  - James A Screen
+  - Doug Smith
+  - Hao Yu
+  journal: "Quarterly\r\nJournal of the Royal Meteorological Society"
+  year: 2026
+  doi: 10.1002/qj.70012
+  orcids:
+  - 0000-0002-7389-7272
+  link: https://doi.org/10.1002/qj.70012
+  n_authors: 8
+  positions:
+    0000-0002-7389-7272: 5
+  date: '2026-01-01'
 - title: Mind the Gap? A Distributional Comparison of Real and Synthetic Priors for
     Tabular Foundation Models
   authors:
@@ -454,15 +474,15 @@
     0000-0002-7389-7272: 1
     0000-0002-8053-1383: 2
   date: '2025-12-01'
-- title: Forecast attribution reveals enhanced heat mortality from climate change
-    in British Columbia heatwave
+- title: Forecast-Attribution reveals enhanced heat-mortality from climate change
+    in British Columbia Heatwave
   authors:
-  - Chin Yang Shapland
-  - Y. T. Eunice Lo
-  - Nicholas J. Leach
-  - Éric Lavigne
-  - Kate Tilling
-  - Dann M. Mitchell
+  - Kate  Tilling
+  - Chin Yang  Shapland
+  - Yuen Tung Eunice  Lo
+  - Dann  Mitchell
+  - Éric  Lavigne
+  - Nicholas James Leach
   journal: Science Advances
   year: 2025
   doi: 10.1126/sciadv.adw8268
@@ -472,29 +492,9 @@
   link: https://doi.org/10.1126/sciadv.adw8268
   n_authors: 6
   positions:
-    0000-0002-0117-3486: 6
-    0000-0002-7389-7272: 2
-  date: '2025-11-21'
-- title: The impact of Arctic sea‐ice loss on winter weather in the British Isles
-  authors:
-  - Stephanie Hay
-  - Ed Blockley
-  - Jennifer L. Catto
-  - Helene Hewitt
-  - Y. T. Eunice Lo
-  - James A. Screen
-  - Doug Smith
-  - Hao Yu
-  journal: Quarterly Journal of the Royal Meteorological Society
-  year: 2025
-  doi: 10.1002/qj.70012
-  orcids:
-  - 0000-0002-7389-7272
-  link: https://doi.org/10.1002/qj.70012
-  n_authors: 8
-  positions:
-    0000-0002-7389-7272: 5
-  date: '2025-10-12'
+    0000-0002-0117-3486: 4
+    0000-0002-7389-7272: 3
+  date: '2025-11-19'
 - title: Health losses attributed to anthropogenic climate change
   authors:
   - Colin J. Carlson
@@ -520,7 +520,7 @@
   n_authors: 14
   positions:
     0000-0002-0117-3486: 2
-  date: '2025-09-17'
+  date: '2025-10-01'
 - title: Ocean variability drives a millennial-scale shift in South Pacific hydroclimate
   authors:
   - Mark Peaple
@@ -909,39 +909,38 @@
   positions:
     0000-0003-3196-3080: 1
   date: '2024-11-15'
-- title: 'Emerging signals of climate change from the equator to the poles: new insights
-    into a warming world'
+- title: Emerging signals of climate change from the equator to the poles
   authors:
   - Matthew Collins
   - Jonathan D. Beverley
-  - Thomas J. Bracegirdle
+  - Thomas J.  Bracegirdle
   - Jennifer Catto
   - Michelle McCrystall
   - Andrea Dittus
   - Nicolas Freychet
   - Jeremy Grist
-  - Gabriele C. Hegerl
+  - Gabriele C.  Hegerl
   - Paul R. Holland
-  - Caroline Holmes
+  - Caroline  Holmes
   - Simon A. Josey
   - Manoj Joshi
   - Ed Hawkins
-  - Eunice Lo
-  - Natalie Lord
-  - Dann Mitchell
-  - Paul-Arthur Monerie
+  - Y. T. Eunice Lo
+  - Natalie S Lord
+  - Daniel M. Mitchell
+  - Paul-Arthur  Monerie
   - Matthew D. K. Priestley
-  - Adam Scaife
-  - James Screen
-  - Natasha Senior
+  - Adam A Scaife
+  - James A Screen
+  - Natasha  Senior
   - David Sexton
   - Emily Shuckburgh
-  - Stefan Siegert
+  - Stefan  Siegert
   - Charles Simpson
   - David B. Stephenson
   - Rowan Sutton
   - Vikki Thompson
-  - Laura J. Wilcox
+  - Laura Wilcox
   - Tim Woollings
   journal: Frontiers in Science
   year: 2024
@@ -979,27 +978,27 @@
   date: '2024-09-23'
 - title: Expert judgement reveals current and emerging UK climate-mortality burden
   authors:
-  - Dann Mitchell
-  - Y T Eunice Lo
+  - Daniel M. Mitchell
+  - Y. T. Eunice Lo
   - Emily Ball
   - Joanne L Godwin
-  - Oliver Andrews
+  - Oliver D Andrews
   - Rosa Barciela
   - Lea Berrang Ford
   - Claudia Di Napoli
-  - Kristie L Ebi
-  - Neven S Fučkar
+  - Kristie Ebi
+  - Nevan Fučkar
   - Antonio Gasparrini
   - Brian Golding
-  - Celia L Gregson
+  - Celia Gregson
   - Gareth J Griffith
   - Sara Khalid
   - Caitlin Robinson
   - Daniela N Schmidt
-  - Charles H Simpson
-  - Robert Stephen John Sparks
+  - Charles Simpson
+  - Robert Sparks
   - Josephine G Walker
-  journal: The Lancet Planetary Health
+  journal: Lancet Planetary Health
   year: 2024
   doi: 10.1016/s2542-5196(24)00175-x
   orcids:
@@ -1012,7 +1011,7 @@
     0000-0002-0117-3486: 1
     0000-0002-7389-7272: 2
     0000-0002-8053-1383: 4
-  date: '2024-09-01'
+  date: '2024-09-05'
 - title: Emergence of multivariate climate change signals
   authors:
   - Andrew D King
@@ -1139,16 +1138,15 @@
     0000-0002-0117-3486: 7
     0000-0003-2766-9823: 4
   date: '2024-02-05'
-- title: 'Managing climate change challenges to water security: Community water governance
-    in Ethiopia and Nepal'
+- title: Managing climate change challenges to water security
   authors:
-  - Adrian Flint
+  - Adrian G Flint
   - Guy Howard
   - Anisha Nijhawan
   - Moti Poudel
   - Abraham Geremew
   - Yohannes Mulugeta
-  - Eunice Lo
+  - Y. T. Eunice Lo
   - Anish Ghimire
   - Manish Baidya
   - Subodh Sharma
@@ -1161,7 +1159,7 @@
   n_authors: 10
   positions:
     0000-0002-7389-7272: 7
-  date: '2024-01-01'
+  date: '2024-02-02'
 - title: 'Heat impacts on human health in the Western Pacific Region: an umbrella
     review'
   authors:
@@ -1256,13 +1254,13 @@
   positions:
     0000-0002-7389-7272: 2
   date: '2023-09-25'
-- title: Shallow-water modelling of the atmospheric circulation regimes of brown dwarfs
-    and their observable features
+- title: Shallow-Water Modelling of the Atmospheric Circulation Regimes of Brown Dwarfs
+    and their Observable Features
   authors:
   - Mark Hammond
-  - Nathan J Mayne
-  - William J M Seviour
-  - Neil T Lewis
+  - Nathan j Mayne
+  - William j m Seviour
+  - Neil t Lewis
   - Xianyu Tan
   - Dann Mitchell
   journal: Monthly Notices of the Royal Astronomical Society
@@ -1319,12 +1317,12 @@
   positions:
     0000-0002-0086-5958: 1
   date: '2023-06-01'
-- title: Rapidly increasing likelihood of exceeding 50 °C in parts of the Mediterranean
+- title: Rapidly increasing likelihood of exceeding 50 °C in parts of the Mediterranean
     and the Middle East due to human influence
   authors:
   - Nikolaos Christidis
   - Dann Mitchell
-  - Peter A. Stott
+  - Peter A Stott
   journal: npj Climate and Atmospheric Science
   year: 2023
   doi: 10.1038/s41612-023-00377-4
@@ -1464,7 +1462,7 @@
   n_authors: 6
   positions:
     0000-0003-3196-3080: 1
-  date: '2022-11-08'
+  date: '2022-11-16'
 - title: Sustained Water Storage in Horn of Africa Drylands Dominated by Seasonal
     Rainfall Extremes
   authors:
@@ -1505,9 +1503,9 @@
   date: '2022-11-01'
 - title: Downplaying the catastrophic health impact of heatwaves costs lives
   authors:
-  - Dann M Mitchell
-  - Y T Eunice Lo
-  journal: BMJ
+  - Daniel M. Mitchell
+  - Y. T. Eunice Lo
+  journal: The BMJ
   year: 2022
   doi: 10.1136/bmj.o1940
   orcids:
@@ -1684,6 +1682,44 @@
   positions:
     0000-0002-0117-3486: 1
   date: '2022-05-01'
+- title: How Well Are Sudden Stratospheric Warming Surface Impacts Captured in CMIP6
+    Climate Models?
+  authors:
+  - Richard J. Hall
+  - Dann M. Mitchell
+  - William J.M. Seviour
+  - Corwin J. Wright
+  journal: 'Journal of Geophysical Research: Atmospheres'
+  year: 2022
+  doi: 10.1029/2021jd035725
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1029/2021jd035725
+  n_authors: 4
+  positions:
+    0000-0002-0117-3486: 2
+  date: '2022-04-16'
+- title: Organising a collaborative online hackathon for cutting‐edge climate research
+  authors:
+  - James Thomas
+  - Emma J. Stone
+  - Dann M. Mitchell
+  - William Seviour
+  - Clair Barnes
+  - Hannah Bloomfield
+  - Julia Crook
+  - Hayley Jones
+  - Calum MacLeod
+  journal: Weather
+  year: 2022
+  doi: 10.1002/wea.4199
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1002/wea.4199
+  n_authors: 9
+  positions:
+    0000-0002-0117-3486: 3
+  date: '2022-04-05'
 - title: Assessing the Climate Resilience of Community-Managed Water Supplies in Ethiopia
     and Nepal
   authors:
@@ -1706,45 +1742,7 @@
   n_authors: 10
   positions:
     0000-0002-7389-7272: 5
-  date: '2022-04-15'
-- title: Organising a collaborative online hackathon for cutting‐edge climate research
-  authors:
-  - James Thomas
-  - Emma J. Stone
-  - Dann M. Mitchell
-  - William Seviour
-  - Clair Barnes
-  - Hannah Bloomfield
-  - Julia Crook
-  - Hayley Jones
-  - Calum MacLeod
-  journal: Weather
-  year: 2022
-  doi: 10.1002/wea.4199
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1002/wea.4199
-  n_authors: 9
-  positions:
-    0000-0002-0117-3486: 3
-  date: '2022-04-05'
-- title: How Well Are Sudden Stratospheric Warming Surface Impacts Captured in CMIP6
-    Climate Models?
-  authors:
-  - Richard J. Hall
-  - Dann M. Mitchell
-  - William J. M Seviour
-  - Corwin J. Wright
-  journal: 'Journal of Geophysical Research: Atmospheres'
-  year: 2022
-  doi: 10.1029/2021jd035725
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1029/2021jd035725
-  n_authors: 4
-  positions:
-    0000-0002-0117-3486: 2
-  date: '2022-04-05'
+  date: '2022-04-01'
 - title: The Bristol CMIP6 Data Hackathon
   authors:
   - Dann M. Mitchell
@@ -1776,14 +1774,14 @@
 - title: Projected risks associated with heat stress in the UK Climate Projections
     (UKCP18)
   authors:
-  - Alan T Kennedy-Asser
+  - Alan Thomas Kennedy-asser
   - Gwilym Owen
-  - Gareth J Griffith
+  - Gareth J. Griffith
   - Oliver Andrews
-  - Y T Eunice Lo
-  - Dann M Mitchell
+  - Y. T. Eunice Lo
+  - Dann M. Mitchell
   - Katie Jenkins
-  - Rachel F Warren
+  - Rachel F. Warren
   journal: Environmental Research Letters
   year: 2022
   doi: 10.1088/1748-9326/ac541a
@@ -1860,15 +1858,15 @@
   positions:
     0000-0002-0117-3486: 6
   date: '2021-12-20'
-- title: Polar Vortices in Planetary Atmospheres
+- title: Polar vortices in planetary atmospheres
   authors:
-  - Dann M. Mitchell
+  - Daniel M. Mitchell
   - Richard K. Scott
-  - William J. M. Seviour
+  - William J M Seviour
   - Stephen I. Thomson
   - Darryn W. Waugh
-  - Nicholas A. Teanby
-  - Emily R. Ball
+  - Nicholas A  Teanby
+  - Emily Ball
   journal: Reviews of Geophysics
   year: 2021
   doi: 10.1029/2020rg000723
@@ -1878,7 +1876,7 @@
   n_authors: 7
   positions:
     0000-0002-0117-3486: 1
-  date: '2021-12-01'
+  date: '2021-12-13'
 - title: Regional disparities and seasonal differences in climate risk to rice labour
   authors:
   - Charles Simpson
@@ -1896,11 +1894,11 @@
   positions:
     0000-0002-0117-3486: 3
   date: '2021-11-15'
-- title: Violence and mental health are likely to get worse in a warming world
+- title: Violence and mental health are likely get worse in a warming world
   authors:
   - Mary Zhang
-  - Dann Mitchell
-  - Vikki Thompson
+  - Daniel M. Mitchell
+  - Vikki L Thompson
   journal: null
   year: 2021
   doi: 10.64628/ab.nhhppnx6r
@@ -1910,7 +1908,23 @@
   n_authors: 3
   positions:
     0000-0002-0117-3486: 2
-  date: '2021-10-27'
+  date: '2021-10-28'
+- title: How will climate change affect UK heatwaves?
+  authors:
+  - Y. T. Eunice Lo
+  - Daniel M. Mitchell
+  journal: Weather
+  year: 2021
+  doi: 10.1002/wea.4061
+  orcids:
+  - 0000-0002-0117-3486
+  - 0000-0002-7389-7272
+  link: https://doi.org/10.1002/wea.4061
+  n_authors: 2
+  positions:
+    0000-0002-0117-3486: 2
+    0000-0002-7389-7272: 1
+  date: '2021-10-01'
 - title: The Roles of Latent Heating and Dust in the Structure and Variability of
     the Northern Martian Polar Vortex
   authors:
@@ -1929,22 +1943,6 @@
   positions:
     0000-0002-0117-3486: 2
   date: '2021-09-24'
-- title: How will climate change affect UK heatwaves?
-  authors:
-  - Y. T. Eunice Lo
-  - Dann M. Mitchell
-  journal: Weather
-  year: 2021
-  doi: 10.1002/wea.4061
-  orcids:
-  - 0000-0002-0117-3486
-  - 0000-0002-7389-7272
-  link: https://doi.org/10.1002/wea.4061
-  n_authors: 2
-  positions:
-    0000-0002-0117-3486: 2
-    0000-0002-7389-7272: 1
-  date: '2021-08-18'
 - title: 'Model cascade from meteorological drivers to river flood hazard: flood-cascade
     v1.0'
   authors:
@@ -1990,13 +1988,13 @@
   positions:
     0000-0002-7389-7272: 8
   date: '2021-07-20'
-- title: Persistent Model Biases in the CMIP6 Representation of Stratospheric Polar
-    Vortex Variability
+- title: Persistent model biases in the CMIP6 representation of stratospheric polar
+    vortex variability
   authors:
-  - Richard J. Hall
-  - Daniel M. Mitchell
-  - William J. M. Seviour
-  - Corwin J. Wright
+  - Richard J Hall
+  - Daniel M Mitchell
+  - William J M Seviour
+  - Corwin J Wright
   journal: 'Journal of Geophysical Research: Atmospheres'
   year: 2021
   doi: 10.1029/2021jd034759
@@ -2055,22 +2053,6 @@
   positions:
     0000-0002-0117-3486: 6
   date: '2021-04-28'
-- title: Tracking the Stratosphere‐to‐Surface Impact of Sudden Stratospheric Warmings
-  authors:
-  - Richard J. Hall
-  - Daniel M. Mitchell
-  - William J. M. Seviour
-  - Corwin J. Wright
-  journal: 'Journal of Geophysical Research: Atmospheres'
-  year: 2021
-  doi: 10.1029/2020jd033881
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1029/2020jd033881
-  n_authors: 4
-  positions:
-    0000-0002-0117-3486: 2
-  date: '2021-02-04'
 - title: Future changes in the frequency of temperature extremes may be underestimated
     in tropical and subtropical regions
   authors:
@@ -2110,16 +2092,16 @@
   positions:
     0000-0002-0117-3486: 2
   date: '2021-02-01'
-- title: Potential vorticity structure of Titan’s polar vortices from Cassini CIRS
-    observations
+- title: Potential Vorticity Structure in Titan's Polar Vortices from Cassini CIRS
+    Observations
   authors:
   - Jason Sharkey
-  - Nicholas A. Teanby
-  - Melody Sylvestre
-  - Dann M. Mitchell
-  - William J.M. Seviour
+  - Nicholas A  Teanby
+  - Melody A S Sylvestre
+  - Daniel M. Mitchell
+  - William J M Seviour
   - Conor A. Nixon
-  - Patrick G.J. Irwin
+  - Patrick G. J. Irwin
   journal: Icarus
   year: 2021
   doi: 10.1016/j.icarus.2020.114030
@@ -2129,7 +2111,7 @@
   n_authors: 7
   positions:
     0000-0002-0117-3486: 4
-  date: '2021-01-01'
+  date: '2021-01-15'
 - title: Evaluating heat extremes in the UK Climate Projections (UKCP18)
   authors:
   - A T Kennedy-Asser
@@ -2146,6 +2128,38 @@
   positions:
     0000-0002-0117-3486: 3
   date: '2021-01-01'
+- title: Tracking the stratosphere-to-surface impact of Sudden Stratospheric Warmings
+  authors:
+  - Richard J Hall
+  - Daniel M Mitchell
+  - William J M Seviour
+  - Corwin J Wright
+  journal: 'Journal of Geophysical Research: Atmospheres'
+  year: 2020
+  doi: 10.1029/2020jd033881
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1029/2020jd033881
+  n_authors: 4
+  positions:
+    0000-0002-0117-3486: 2
+  date: '2020-12-25'
+- title: The numerous approaches to tracking extratropical cyclones and the challenges
+    they present
+  authors:
+  - Erin Walker
+  - Daniel M. Mitchell
+  - William J M Seviour
+  journal: Weather
+  year: 2020
+  doi: 10.1002/wea.3861
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1002/wea.3861
+  n_authors: 3
+  positions:
+    0000-0002-0117-3486: 2
+  date: '2020-11-20'
 - title: Concerns over calculating injury-related deaths associated with temperature
   authors:
   - Dann Mitchell
@@ -2167,45 +2181,6 @@
     0000-0002-0117-3486: 1
     0000-0002-7389-7272: 6
   date: '2020-11-16'
-- title: The numerous approaches to tracking extratropical cyclones and the challenges
-    they present
-  authors:
-  - Erin Walker
-  - Daniel Mitchell
-  - William Seviour
-  journal: Weather
-  year: 2020
-  doi: 10.1002/wea.3861
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1002/wea.3861
-  n_authors: 3
-  positions:
-    0000-0002-0117-3486: 2
-  date: '2020-11-01'
-- title: 'U.K. Climate Projections: Summer Daytime and Nighttime Urban Heat Island
-    Changes in England’s Major Cities'
-  authors:
-  - Y. T. Eunice Lo
-  - Daniel M. Mitchell
-  - Sylvia I. Bohnenstengel
-  - Mat Collins
-  - Ed Hawkins
-  - Gabriele C. Hegerl
-  - Manoj Joshi
-  - Peter A. Stott
-  journal: Journal of Climate
-  year: 2020
-  doi: 10.1175/jcli-d-19-0961.1
-  orcids:
-  - 0000-0002-0117-3486
-  - 0000-0002-7389-7272
-  link: https://doi.org/10.1175/jcli-d-19-0961.1
-  n_authors: 8
-  positions:
-    0000-0002-0117-3486: 2
-    0000-0002-7389-7272: 1
-  date: '2020-10-15'
 - title: 'The vertical profile of recent tropical temperature trends: Persistent model
     biases in the context of internal variability'
   authors:
@@ -2226,24 +2201,28 @@
     0000-0002-0117-3486: 1
     0000-0002-7389-7272: 2
   date: '2020-10-01'
-- title: Extreme hurricane rainfall affecting the Caribbean mitigated by the paris
-    agreement goals
+- title: UK Climate Projections
   authors:
-  - E L Vosper
-  - D M Mitchell
-  - K Emanuel
-  journal: Environmental Research Letters
+  - Y. T. Eunice Lo
+  - Daniel M. Mitchell
+  - Sylvia I. Bohnenstengel
+  - Mat Collins
+  - Ed  Hawkins
+  - Gabriele C. Hegerl
+  - Manoj Joshi
+  - Peter A. Stott
+  journal: Journal of Climate
   year: 2020
-  doi: 10.1088/1748-9326/ab9794
+  doi: 10.1175/jcli-d-19-0961.1
   orcids:
   - 0000-0002-0117-3486
-  - 0000-0003-2766-9823
-  link: https://doi.org/10.1088/1748-9326/ab9794
-  n_authors: 3
+  - 0000-0002-7389-7272
+  link: https://doi.org/10.1175/jcli-d-19-0961.1
+  n_authors: 8
   positions:
     0000-0002-0117-3486: 2
-    0000-0003-2766-9823: 1
-  date: '2020-10-01'
+    0000-0002-7389-7272: 1
+  date: '2020-09-23'
 - title: Global aridity changes due to differences in surface energy and water balance
     between 1.5 °C and 2 °C warming
   authors:
@@ -2264,8 +2243,8 @@
   positions:
     0000-0002-0117-3486: 7
   date: '2020-09-01'
-- title: 'Effects of 1.5°C and 2°C of warming on regional reference evapotranspiration
-    and drying: A case study of the Yellow River Basin, China'
+- title: Effects of 1.5°C and 2°C of warming on regional reference evapotranspiration
+    and drying
   authors:
   - Dongnan Jian
   - Zhuguo Ma
@@ -2285,6 +2264,24 @@
   positions:
     0000-0002-0117-3486: 5
   date: '2020-06-15'
+- title: Extreme Hurricane Rainfall affecting the Caribbean mitigated by the Paris
+    Agreement Goals
+  authors:
+  - Emily L Vosper
+  - Daniel M. Mitchell
+  - Kerry Emanuel
+  journal: Environmental Research Letters
+  year: 2020
+  doi: 10.1088/1748-9326/ab9794
+  orcids:
+  - 0000-0002-0117-3486
+  - 0000-0003-2766-9823
+  link: https://doi.org/10.1088/1748-9326/ab9794
+  n_authors: 3
+  positions:
+    0000-0002-0117-3486: 2
+    0000-0003-2766-9823: 1
+  date: '2020-05-28'
 - title: Historical and future anthropogenic warming effects on droughts, fires and
     fire emissions of CO 2 and PM 2.5 in equatorial Asia when 2015-like El Niño events
     occur
@@ -2335,20 +2332,21 @@
     0000-0002-0117-3486: 8
     0000-0002-7389-7272: 9
   date: '2020-05-15'
-- title: Mapping the Zonal Structure of Titan's Northern Polar Vortex
+- title: Mapping the zonal structure of Titan's northern polar vortex
   authors:
   - Jason Sharkey
-  - Nicholas A Teanby
-  - Melody A S Sylvestre
-  - Daniel M. Mitchell
-  - William J M Seviour
-  - CA Nixon
-  - PGJ Irwin
+  - Nicholas A. Teanby
+  - Melody Sylvestre
+  - Dann M. Mitchell
+  - William J.M. Seviour
+  - Conor A. Nixon
+  - Patrick G.J. Irwin
   journal: Icarus
   year: 2020
-  doi: null
+  doi: 10.1016/j.icarus.2019.113441
   orcids:
   - 0000-0002-0117-3486
+  link: https://doi.org/10.1016/j.icarus.2019.113441
   n_authors: 7
   positions:
     0000-0002-0117-3486: 4
@@ -2726,6 +2724,28 @@
   positions:
     0000-0002-0117-3486: 6
   date: '2018-09-13'
+- title: Higher CO2 concentrations increase extreme event risk in a 1.5 °c world
+  authors:
+  - Hugh S. Baker
+  - Richard J. Millar
+  - David J. Karoly
+  - Urs Beyerle
+  - Benoit P. Guillod
+  - Dann Mitchell
+  - Hideo Shiogama
+  - Sarah Sparrow
+  - Tim Woollings
+  - Myles R. Allen
+  journal: Nature Climate Change
+  year: 2018
+  doi: 10.1038/s41558-018-0190-1
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1038/s41558-018-0190-1
+  n_authors: 10
+  positions:
+    0000-0002-0117-3486: 6
+  date: '2018-07-01'
 - title: Reduced heat exposure by limiting global warming to 1.5 °C
   authors:
   - Andrew D. King
@@ -2771,38 +2791,16 @@
   positions:
     0000-0002-0117-3486: 1
   date: '2018-06-25'
-- title: Higher CO2 concentrations increase extreme event risk in a 1.5 °C world
-  authors:
-  - Hugh S. Baker
-  - Richard J. Millar
-  - David J. Karoly
-  - Urs Beyerle
-  - Benoit P. Guillod
-  - Dann Mitchell
-  - Hideo Shiogama
-  - Sarah Sparrow
-  - Tim Woollings
-  - Myles R. Allen
-  journal: Nature Climate Change
-  year: 2018
-  doi: 10.1038/s41558-018-0190-1
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1038/s41558-018-0190-1
-  n_authors: 10
-  positions:
-    0000-0002-0117-3486: 6
-  date: '2018-06-11'
-- title: Changes in European wind energy generation potential within a 1.5 °C warmer
+- title: Changes in European wind energy generation potential within a 1.5 °c warmer
     world
   authors:
   - J Scott Hosking
-  - D MacLeod
+  - David A Macleod
   - T Phillips
-  - C R Holmes
-  - P Watson
-  - E F Shuckburgh
-  - D Mitchell
+  - C Holmes
+  - Peter A G Watson
+  - Emily Shuckburgh
+  - Daniel M. Mitchell
   journal: Environmental Research Letters
   year: 2018
   doi: 10.1088/1748-9326/aabf78
@@ -2812,7 +2810,26 @@
   n_authors: 7
   positions:
     0000-0002-0117-3486: 7
-  date: '2018-05-01'
+  date: '2018-05-17'
+- title: The myriad challenges of the Paris Agreement
+  authors:
+  - Dann Mitchell
+  - Myles R. Allen
+  - Jim W. Hall
+  - Benito Muller
+  - Lavanya Rajamani
+  - Corinne Le Quéré
+  journal: 'Philosophical Transactions of the Royal Society A: Mathematical, Physical
+    and Engineering Sciences'
+  year: 2018
+  doi: 10.1098/rsta.2018.0066
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1098/rsta.2018.0066
+  n_authors: 6
+  positions:
+    0000-0002-0117-3486: 1
+  date: '2018-05-13'
 - title: Midlatitude atmospheric circulation responses under 1.5 and 2.0 °C warming
     and implications for regional impacts
   authors:
@@ -2843,25 +2860,6 @@
   positions:
     0000-0002-0117-3486: 13
   date: '2018-04-16'
-- title: The myriad challenges of the Paris Agreement
-  authors:
-  - Dann Mitchell
-  - Myles R. Allen
-  - Jim W. Hall
-  - Benito Muller
-  - Lavanya Rajamani
-  - Corinne Le Quéré
-  journal: 'Philosophical Transactions of the Royal Society A: Mathematical, Physical
-    and Engineering Sciences'
-  year: 2018
-  doi: 10.1098/rsta.2018.0066
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1098/rsta.2018.0066
-  n_authors: 6
-  positions:
-    0000-0002-0117-3486: 1
-  date: '2018-04-02'
 - title: Climate extremes, land–climate feedbacks and land-use forcing at 1.5°C
   authors:
   - Sonia I. Seneviratne
@@ -2920,25 +2918,44 @@
   positions:
     0000-0002-0117-3486: 3
   date: '2018-03-28'
-- title: 'Biogeophysical Impacts of Land‐Use Change on Climate Extremes in Low‐Emission
-    Scenarios: Results From HAPPI‐Land'
+- title: Severe Frosts in Western Australia in September 2016
   authors:
-  - Annette L. Hirsch
-  - Benoit P. Guillod
-  - Sonia I. Seneviratne
-  - Urs Beyerle
-  - Lena R. Boysen
-  - Victor Brovkin
-  - Edouard L. Davin
-  - Jonathan C. Doelman
-  - Hyungjun Kim
+  - Michael Grose
+  - Mitchell Black
+  - James Risbey
+  - Peter Uhe
+  - Pandora Hope
+  - Karsten Haustein
   - Daniel M. Mitchell
-  - Tomoko Nitta
-  - Hideo Shiogama
-  - Sarah Sparrow
-  - Elke Stehfest
-  - Detlef P. van Vuuren
-  - Simon Wilson
+  journal: Bulletin of the American Meteorological Society
+  year: 2018
+  doi: 10.1175/bams-d-17-0088.1
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1175/bams-d-17-0088.1
+  n_authors: 7
+  positions:
+    0000-0002-0117-3486: 7
+  date: '2018-03-26'
+- title: Biogeophysical impacts of land use change on climate extremes in low emission
+    scenarios
+  authors:
+  - Annette Hirsch
+  - Benoit Guillod
+  - Sonia Seneviratne
+  - Urs Beyerle
+  - L Boysen
+  - V Brovkin
+  - E Davin
+  - J Doelman
+  - H Kim
+  - Daniel M. Mitchell
+  - T Nitta
+  - H Shiogama
+  - 'S Sparrow '
+  - E Stehfest
+  - D van Vuuren
+  - S Wilson
   journal: Earth's Future
   year: 2018
   doi: 10.1002/2017ef000744
@@ -2948,16 +2965,16 @@
   n_authors: 16
   positions:
     0000-0002-0117-3486: 10
-  date: '2018-03-01'
-- title: Coupling of Stratospheric Warmings with Mesospheric Coolings in Observations
-    and Simulations
+  date: '2018-03-08'
+- title: Coupling of stratospheric warmings with mesospheric coolings in observations
+    and simulations
   authors:
   - Christoph Zülicke
   - Erich Becker
   - Vivien Matthias
-  - Dieter H. W. Peters
+  - Dieter H.W. Peters
   - Hauke Schmidt
-  - Han-Li Liu
+  - Han Li Liu
   - Laura de la Torre Ramos
   - Daniel M. Mitchell
   journal: Journal of Climate
@@ -2969,34 +2986,15 @@
   n_authors: 8
   positions:
     0000-0002-0117-3486: 8
-  date: '2018-01-19'
-- title: Severe Frosts in Western Australia in September 2016
-  authors:
-  - Michael R. Grose
-  - Mitchell Black
-  - James S. Risbey
-  - Peter Uhe
-  - Pandora K. Hope
-  - Karsten Haustein
-  - Dann Mitchell
-  journal: Bulletin of the American Meteorological Society
-  year: 2018
-  doi: 10.1175/bams-d-17-0088.1
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1175/bams-d-17-0088.1
-  n_authors: 7
-  positions:
-    0000-0002-0117-3486: 7
-  date: '2018-01-01'
+  date: '2018-02-01'
 - title: Climatology and interannual variability of dynamic variables in multiple
     reanalyses evaluated by the SPARC Reanalysis Intercomparison Project (S-RIP)
   authors:
-  - Craig S. Long
+  - Craig  Long
   - Masatomo Fujiwara
   - Sean Davis
   - Daniel M. Mitchell
-  - Corwin J. Wright
+  - Corwin Wright
   journal: Atmospheric Chemistry and Physics
   year: 2017
   doi: 10.5194/acp-17-14593-2017
@@ -3012,7 +3010,7 @@
   - K. Haustein
   - M. R. Allen
   - P. M. Forster
-  - F. E. L. Otto
+  - F. E.L. Otto
   - D. M. Mitchell
   - H. D. Matthews
   - D. J. Frame
@@ -3025,11 +3023,11 @@
   n_authors: 7
   positions:
     0000-0002-0117-3486: 5
-  date: '2017-11-13'
-- title: 'Hurricanes Harvey, Irma and Maria: how natural were these ‘natural disasters’?'
+  date: '2017-12-01'
+- title: Hurricanes Harvey, Irma and Maria
   authors:
   - Emily Shuckburgh
-  - Dann Mitchell
+  - Daniel M. Mitchell
   - Peter Stott
   journal: Weather
   year: 2017
@@ -3040,12 +3038,12 @@
   n_authors: 3
   positions:
     0000-0002-0117-3486: 2
-  date: '2017-11-01'
-- title: Australia's Unprecedented Future Temperature Extremes Under Paris Limits
-    to Warming
+  date: '2017-11-08'
+- title: Australia's unprecedented future temperature extremes under Paris limits
+    to warming
   authors:
-  - Sophie C. Lewis
-  - Andrew D. King
+  - Sophie Lewis
+  - Andrew  King
   - Daniel M. Mitchell
   journal: Geophysical Research Letters
   year: 2017
@@ -3057,46 +3055,6 @@
   positions:
     0000-0002-0117-3486: 3
   date: '2017-10-13'
-- title: Experimental evolution reveals that sperm competition intensity selects for
-    longer, more costly sperm
-  authors:
-  - Joanne L. Godwin
-  - Ramakrishnan Vasudeva
-  - Łukasz Michalczyk
-  - Oliver Y. Martin
-  - Alyson J. Lumley
-  - Tracey Chapman
-  - Matthew J. G. Gage
-  journal: Evolution Letters
-  year: 2017
-  doi: 10.1002/evl3.13
-  orcids:
-  - 0000-0002-8053-1383
-  link: https://doi.org/10.1002/evl3.13
-  n_authors: 7
-  positions:
-    0000-0002-8053-1383: 1
-  date: '2017-06-01'
-- title: Experimental evolution reveals that sperm competition intensity selects for
-    longer, more costly sperm
-  authors:
-  - Joanne L. Godwin
-  - Ramakrishnan Vasudeva
-  - Łukasz Michalczyk
-  - Oliver Y. Martin
-  - Alyson J. Lumley
-  - Tracey Chapman
-  - Matthew J. G. Gage
-  journal: Evolution Letters
-  year: 2017
-  doi: 10.1002/evl3.13
-  orcids:
-  - 0000-0002-8053-1383
-  link: https://doi.org/10.1002/evl3.13
-  n_authors: 7
-  positions:
-    0000-0002-8053-1383: 1
-  date: '2017-06-01'
 - title: 'weather@home 2: validation of an improved global–regional climate modelling
     system'
   authors:
@@ -3122,8 +3080,7 @@
   positions:
     0000-0002-0117-3486: 6
   date: '2017-05-05'
-- title: 'Half a degree additional warming, prognosis and projected impacts (HAPPI):
-    background and experimental design'
+- title: Half a degree additional warming, prognosis and projected impacts (HAPPI)
   authors:
   - Daniel Mitchell
   - Krishna AchutaRao
@@ -3141,7 +3098,7 @@
   - Nicholas Klingaman
   - Neil Massey
   - Erich Fischer
-  - Carl-Friedrich Schleussner
+  - Carl Friedrich Schleussner
   - John Scinocca
   - Øyvind Seland
   - Hideo Shiogama
@@ -3194,6 +3151,46 @@
   positions:
     0000-0002-0117-3486: 2
   date: '2017-01-11'
+- title: Experimental evolution reveals that sperm competition intensity selects for
+    longer, more costly sperm
+  authors:
+  - Joanne L. Godwin
+  - Ramakrishnan Vasudeva
+  - Łukasz Michalczyk
+  - Oliver Y. Martin
+  - Alyson J. Lumley
+  - Tracey Chapman
+  - Matthew J. G. Gage
+  journal: null
+  year: 2017
+  doi: 10.1002/evl3.13
+  orcids:
+  - 0000-0002-8053-1383
+  link: https://doi.org/10.1002/evl3.13
+  n_authors: 7
+  positions:
+    0000-0002-8053-1383: 1
+  date: '2017-01-01'
+- title: Experimental evolution reveals that sperm competition intensity selects for
+    longer, more costly sperm
+  authors:
+  - Joanne L. Godwin
+  - Ramakrishnan Vasudeva
+  - Łukasz Michalczyk
+  - Oliver Y. Martin
+  - Alyson J. Lumley
+  - Tracey Chapman
+  - Matthew J. G. Gage
+  journal: null
+  year: 2017
+  doi: 10.1002/evl3.13
+  orcids:
+  - 0000-0002-8053-1383
+  link: https://doi.org/10.1002/evl3.13
+  n_authors: 7
+  positions:
+    0000-0002-8053-1383: 1
+  date: '2017-01-01'
 - title: Detecting sulphate aerosol geoengineering with different methods
   authors:
   - Y. T. Eunice Lo
@@ -3242,24 +3239,6 @@
   positions:
     0000-0002-0117-3486: 1
   date: '2016-12-01'
-- title: Investigating event‐specific drought attribution using self‐organizing maps
-  authors:
-  - Luke J. Harrington
-  - Peter B. Gibson
-  - Sam M. Dean
-  - Daniel Mitchell
-  - Suzanne M. Rosier
-  - David J. Frame
-  journal: 'Journal of Geophysical Research: Atmospheres'
-  year: 2016
-  doi: 10.1002/2016jd025602
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1002/2016jd025602
-  n_authors: 6
-  positions:
-    0000-0002-0117-3486: 4
-  date: '2016-11-11'
 - title: Assessing mid-latitude dynamics in extreme event attribution systems
   authors:
   - Daniel Mitchell
@@ -3307,49 +3286,12 @@
   positions:
     0000-0002-0117-3486: 1
   date: '2016-07-01'
-- title: Realizing the impacts of a 1.5 °C warmer world
-  authors:
-  - Daniel Mitchell
-  - Rachel James
-  - Piers M. Forster
-  - Richard A. Betts
-  - Hideo Shiogama
-  - Myles Allen
-  journal: Nature Climate Change
-  year: 2016
-  doi: 10.1038/nclimate3055
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1038/nclimate3055
-  n_authors: 6
-  positions:
-    0000-0002-0117-3486: 1
-  date: '2016-06-06'
-- title: Emergence of heat extremes attributable to anthropogenic influences
-  authors:
-  - Andrew D. King
-  - Mitchell T. Black
-  - Seung‐Ki Min
-  - Erich M. Fischer
-  - Daniel M. Mitchell
-  - Luke J. Harrington
-  - Sarah E. Perkins‐Kirkpatrick
-  journal: Geophysical Research Letters
-  year: 2016
-  doi: 10.1002/2015gl067448
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1002/2015gl067448
-  n_authors: 7
-  positions:
-    0000-0002-0117-3486: 5
-  date: '2016-04-02'
-- title: Stratospheric polar vortex splits and displacements in the high‐top CMIP5
+- title: Stratospheric polar vortex splits and displacements in the high-top CMIP5
     climate models
   authors:
-  - William J. M. Seviour
-  - Lesley J. Gray
-  - Daniel M. Mitchell
+  - W.J.M. Seviour
+  - L.J. Gray
+  - D.M. Mitchell
   journal: 'Journal of Geophysical Research: Atmospheres'
   year: 2016
   doi: 10.1002/2015jd024178
@@ -3359,11 +3301,66 @@
   n_authors: 3
   positions:
     0000-0002-0117-3486: 3
-  date: '2016-02-16'
+  date: '2016-01-01'
+- title: Realizing the impacts of a 1.5 °C warmer world
+  authors:
+  - D. Mitchell
+  - R. James
+  - P.M. Forster
+  - R.A. Betts
+  - H. Shiogama
+  - M. Allen
+  journal: Nature Climate Change
+  year: 2016
+  doi: 10.1038/nclimate3055
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1038/nclimate3055
+  n_authors: 6
+  positions:
+    0000-0002-0117-3486: 1
+  date: '2016-01-01'
+- title: Investigating event-specific drought attribution using self-organizing maps
+  authors:
+  - L.J. Harrington
+  - P.B. Gibson
+  - S.M. Dean
+  - D. Mitchell
+  - S.M. Rosier
+  - D.J. Frame
+  journal: 'Journal of Geophysical Research: Atmospheres'
+  year: 2016
+  doi: 10.1002/2016jd025602
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1002/2016jd025602
+  n_authors: 6
+  positions:
+    0000-0002-0117-3486: 4
+  date: '2016-01-01'
+- title: Emergence of heat extremes attributable to anthropogenic influences
+  authors:
+  - A.D. King
+  - M.T. Black
+  - S.-K. Min
+  - E.M. Fischer
+  - D.M. Mitchell
+  - L.J. Harrington
+  - S.E. Perkins-Kirkpatrick
+  journal: Geophysical Research Letters
+  year: 2016
+  doi: 10.1002/2015gl067448
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1002/2015gl067448
+  n_authors: 7
+  positions:
+    0000-0002-0117-3486: 5
+  date: '2016-01-01'
 - title: Attributing the forced components of observed stratospheric temperature variability
     to external drivers
   authors:
-  - D. M. Mitchell
+  - D.M. Mitchell
   journal: Quarterly Journal of the Royal Meteorological Society
   year: 2016
   doi: 10.1002/qj.2707
@@ -3416,10 +3413,10 @@
   positions:
     0000-0002-0117-3486: 5
   date: '2015-12-09'
-- title: 'The 2014 Drought in the Horn of Africa: Attribution of Meteorological Drivers'
+- title: The 2014 drought in the horn of Africa
   authors:
   - T. R. Marthews
-  - F. E. L. Otto
+  - F. E.L. Otto
   - D. Mitchell
   - S. J. Dadson
   - R. G. Jones
@@ -3476,26 +3473,6 @@
   positions:
     0000-0002-0117-3486: 2
   date: '2015-09-01'
-- title: Stratospheric influence on tropospheric jet streams, storm tracks and surface
-    weather
-  authors:
-  - Joseph Kidston
-  - Adam A. Scaife
-  - Steven C. Hardiman
-  - Daniel M. Mitchell
-  - Neal Butchart
-  - Mark P. Baldwin
-  - Lesley J. Gray
-  journal: Nature Geoscience
-  year: 2015
-  doi: 10.1038/ngeo2424
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1038/ngeo2424
-  n_authors: 7
-  positions:
-    0000-0002-0117-3486: 4
-  date: '2015-05-18'
 - title: Sexual selection protects against extinction
   authors:
   - Alyson J. Lumley
@@ -3543,11 +3520,46 @@
   positions:
     0000-0002-0117-3486: 3
   date: '2015-04-22'
-- title: 'Solar signals in CMIP‐5 simulations: the stratospheric pathway'
+- title: The stratopause evolution during different types of sudden stratospheric
+    warming event
   authors:
-  - D. M. Mitchell
+  - E. Vignon
+  - D.M. Mitchell
+  journal: Climate Dynamics
+  year: 2015
+  doi: 10.1007/s00382-014-2292-4
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1007/s00382-014-2292-4
+  n_authors: 2
+  positions:
+    0000-0002-0117-3486: 2
+  date: '2015-01-01'
+- title: Stratospheric influence on tropospheric jet streams, storm tracks and surface
+    weather
+  authors:
+  - J. Kidston
+  - A.A. Scaife
+  - S.C. Hardiman
+  - D.M. Mitchell
+  - N. Butchart
+  - M.P. Baldwin
+  - L.J. Gray
+  journal: Nature Geoscience
+  year: 2015
+  doi: 10.1038/ngeo2424
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1038/ngeo2424
+  n_authors: 7
+  positions:
+    0000-0002-0117-3486: 4
+  date: '2015-01-01'
+- title: 'Solar signals in CMIP-5 simulations: The stratospheric pathway'
+  authors:
+  - D.M. Mitchell
   - S. Misios
-  - L. J. Gray
+  - L.J. Gray
   - K. Tourpali
   - K. Matthes
   - L. Hood
@@ -3566,7 +3578,7 @@
   n_authors: 12
   positions:
     0000-0002-0117-3486: 1
-  date: '2015-04-09'
+  date: '2015-01-01'
 - title: Signatures of naturally induced variability in the atmosphere using multiple
     reanalysis datasets
   authors:
@@ -3607,40 +3619,6 @@
   positions:
     0000-0002-0117-3486: 4
   date: '2014-11-12'
-- title: Characterizing loss and damage from climate change
-  authors:
-  - Rachel James
-  - Friederike Otto
-  - Hannah Parker
-  - Emily Boyd
-  - Rosalind Cornforth
-  - Daniel Mitchell
-  - Myles Allen
-  journal: Nature Climate Change
-  year: 2014
-  doi: 10.1038/nclimate2411
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1038/nclimate2411
-  n_authors: 7
-  positions:
-    0000-0002-0117-3486: 6
-  date: '2014-10-29'
-- title: The stratopause evolution during different types of sudden stratospheric
-    warming event
-  authors:
-  - Etienne Vignon
-  - Daniel M. Mitchell
-  journal: Climate Dynamics
-  year: 2014
-  doi: 10.1007/s00382-014-2292-4
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1007/s00382-014-2292-4
-  n_authors: 2
-  positions:
-    0000-0002-0117-3486: 2
-  date: '2014-08-26'
 - title: 'Polar vortices on Earth and Mars: A comparative study of the climatology
     and variability from reanalyses'
   authors:
@@ -3682,6 +3660,25 @@
   positions:
     0000-0002-7389-7272: 5
   date: '2014-02-01'
+- title: Characterizing loss and damage from climate change
+  authors:
+  - R. James
+  - F. Otto
+  - H. Parker
+  - E. Boyd
+  - R. Cornforth
+  - D. Mitchell
+  - M. Allen
+  journal: Nature Climate Change
+  year: 2014
+  doi: 10.1038/nclimate2411
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1038/nclimate2411
+  n_authors: 7
+  positions:
+    0000-0002-0117-3486: 6
+  date: '2014-01-01'
 - title: A lagged response to the 11 year solar cycle in observed winter Atlantic/European
     weather patterns
   authors:
@@ -3705,56 +3702,6 @@
   positions:
     0000-0002-0117-3486: 3
   date: '2013-12-20'
-- title: A practical method to identify displaced and split stratospheric polar vortex
-    events
-  authors:
-  - William J. M. Seviour
-  - Daniel M. Mitchell
-  - Lesley J. Gray
-  journal: Geophysical Research Letters
-  year: 2013
-  doi: 10.1002/grl.50927
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1002/grl.50927
-  n_authors: 3
-  positions:
-    0000-0002-0117-3486: 2
-  date: '2013-10-01'
-- title: Revisiting the controversial issue of tropical tropospheric temperature trends
-  authors:
-  - D. M. Mitchell
-  - P. W. Thorne
-  - P. A. Stott
-  - L. J. Gray
-  journal: Geophysical Research Letters
-  year: 2013
-  doi: 10.1002/grl.50465
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1002/grl.50465
-  n_authors: 4
-  positions:
-    0000-0002-0117-3486: 1
-  date: '2013-06-10'
-- title: The Influence of Stratospheric Vortex Displacements and Splits on Surface
-    Climate
-  authors:
-  - Daniel M. Mitchell
-  - Lesley J. Gray
-  - James Anstey
-  - Mark P. Baldwin
-  - Andrew J. Charlton-Perez
-  journal: Journal of Climate
-  year: 2013
-  doi: 10.1175/jcli-d-12-00030.1
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1175/jcli-d-12-00030.1
-  n_authors: 5
-  positions:
-    0000-0002-0117-3486: 1
-  date: '2013-04-15'
 - title: 'Models versus radiosondes in the free atmosphere: A new detection and attribution
     analysis of temperature'
   authors:
@@ -3776,17 +3723,35 @@
   positions:
     0000-0002-0117-3486: 3
   date: '2013-03-27'
+- title: The influence of stratospheric vortex displacements and splits on surface
+    climate
+  authors:
+  - D.M. Mitchell
+  - L.J. Gray
+  - J. Anstey
+  - M.P. Baldwin
+  - A.J. Charlton-Perez
+  journal: Journal of Climate
+  year: 2013
+  doi: 10.1175/jcli-d-12-00030.1
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1175/jcli-d-12-00030.1
+  n_authors: 5
+  positions:
+    0000-0002-0117-3486: 1
+  date: '2013-01-01'
 - title: The impact of stratospheric resolution on the detectability of climate change
     signals in the free atmosphere
   authors:
-  - D. M. Mitchell
-  - P. A. Stott
-  - L. J. Gray
-  - M. R. Allen
-  - F. C. Lott
+  - D.M. Mitchell
+  - P.A. Stott
+  - L.J. Gray
+  - M.R. Allen
+  - F.C. Lott
   - N. Butchart
-  - S. C. Hardiman
-  - S. M. Osprey
+  - S.C. Hardiman
+  - S.M. Osprey
   journal: Geophysical Research Letters
   year: 2013
   doi: 10.1002/grl.50177
@@ -3796,54 +3761,47 @@
   n_authors: 8
   positions:
     0000-0002-0117-3486: 1
-  date: '2013-03-06'
-- title: CORRIGENDUM
+  date: '2013-01-01'
+- title: Revisiting the controversial issue of tropical tropospheric temperature trends
   authors:
-  - Daniel M. Mitchell
-  - Scott M. Osprey
-  - Lesley J. Gray
-  - Neal Butchart
-  - Steven C. Hardiman
-  - Andrew J. Charlton-Perez
-  - Peter Watson
-  journal: Journal of the Atmospheric Sciences
-  year: 2012
-  doi: 10.1175/jas-d-12-0234.1
+  - D.M. Mitchell
+  - P.W. Thorne
+  - P.A. Stott
+  - L.J. Gray
+  journal: Geophysical Research Letters
+  year: 2013
+  doi: 10.1002/grl.50465
   orcids:
   - 0000-0002-0117-3486
-  link: https://doi.org/10.1175/jas-d-12-0234.1
-  n_authors: 7
+  link: https://doi.org/10.1002/grl.50465
+  n_authors: 4
   positions:
     0000-0002-0117-3486: 1
-  date: '2012-12-01'
-- title: The Effect of Climate Change on the Variability of the Northern Hemisphere
-    Stratospheric Polar Vortex
+  date: '2013-01-01'
+- title: A practical method to identify displaced and split stratospheric polar vortex
+    events
   authors:
-  - Daniel M. Mitchell
-  - Scott M. Osprey
-  - Lesley J. Gray
-  - Neal Butchart
-  - Steven C. Hardiman
-  - Andrew J. Charlton-Perez
-  - Peter Watson
-  journal: Journal of the Atmospheric Sciences
-  year: 2012
-  doi: 10.1175/jas-d-12-021.1
+  - W.J.M. Seviour
+  - D.M. Mitchell
+  - L.J. Gray
+  journal: Geophysical Research Letters
+  year: 2013
+  doi: 10.1002/grl.50927
   orcids:
   - 0000-0002-0117-3486
-  link: https://doi.org/10.1175/jas-d-12-021.1
-  n_authors: 7
+  link: https://doi.org/10.1002/grl.50927
+  n_authors: 3
   positions:
-    0000-0002-0117-3486: 1
-  date: '2012-08-01'
-- title: The nature of Arctic polar vortices in chemistry–climate models
+    0000-0002-0117-3486: 2
+  date: '2013-01-01'
+- title: The nature of Arctic polar vortices in chemistry-climate models
   authors:
-  - D. M. Mitchell
-  - A. J. Charlton‐Perez
-  - L. J. Gray
+  - D.M. Mitchell
+  - A.J. Charlton-Perez
+  - L.J. Gray
   - H. Akiyoshi
   - N. Butchart
-  - S. C. Hardiman
+  - S.C. Hardiman
   - O. Morgenstern
   - T. Nakamura
   - E. Rozanov
@@ -3859,39 +3817,47 @@
   n_authors: 12
   positions:
     0000-0002-0117-3486: 1
-  date: '2012-03-07'
-- title: The structure and evolution of the stratospheric vortex in response to natural
-    forcings
+  date: '2012-01-01'
+- title: The effect of climate change on the variability of the northern Hemisphere
+    stratospheric polar vortex
   authors:
-  - D. M. Mitchell
-  - L. J. Gray
-  - A. J. Charlton-Perez
-  journal: Journal of Geophysical Research
-  year: 2011
-  doi: 10.1029/2011jd015788
-  orcids:
-  - 0000-0002-0117-3486
-  link: https://doi.org/10.1029/2011jd015788
-  n_authors: 3
-  positions:
-    0000-0002-0117-3486: 1
-  date: '2011-08-10'
-- title: Characterizing the Variability and Extremes of the Stratospheric Polar Vortices
-    Using 2D Moment Analysis
-  authors:
-  - Daniel M. Mitchell
-  - Andrew J. Charlton-Perez
-  - Lesley J. Gray
+  - D.M. Mitchell
+  - S.M. Osprey
+  - L.J. Gray
+  - N. Butchart
+  - S.C. Hardimanm
+  - A.J. Charlton-Perez
+  - P. Watson
   journal: Journal of the Atmospheric Sciences
-  year: 2011
-  doi: 10.1175/2010jas3555.1
+  year: 2012
+  doi: 10.1175/jas-d-12-021.1
   orcids:
   - 0000-0002-0117-3486
-  link: https://doi.org/10.1175/2010jas3555.1
-  n_authors: 3
+  link: https://doi.org/10.1175/jas-d-12-021.1
+  n_authors: 7
   positions:
     0000-0002-0117-3486: 1
-  date: '2011-06-01'
+  date: '2012-01-01'
+- title: Corrigendum to The effect of climate changes on the variability of the Northern
+    Hemisphere stratospheric polar vortex [J. Atmos. Sci., 69, (2012) 2608-2618]
+  authors:
+  - D.M. Mitchell
+  - S.M. Osprey
+  - L.J. Gray
+  - N. Butchart
+  - S.C. Hardiman
+  - A.J. Charlton-Perez
+  - W. Peter
+  journal: Journal of the Atmospheric Sciences
+  year: 2012
+  doi: 10.1175/jas-d-12-0234.1
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1175/jas-d-12-0234.1
+  n_authors: 7
+  positions:
+    0000-0002-0117-3486: 1
+  date: '2012-01-01'
 - title: On the Use of Geometric Moments to Examine the Continuum of Sudden Stratospheric
     Warmings
   authors:
@@ -3909,3 +3875,35 @@
   positions:
     0000-0002-0117-3486: 2
   date: '2011-03-01'
+- title: The structure and evolution of the stratospheric vortex in response to natural
+    forcings
+  authors:
+  - D.M. Mitchell
+  - L.J. Gray
+  - A.J. Charlton-Perez
+  journal: Journal of Geophysical Research Atmospheres
+  year: 2011
+  doi: 10.1029/2011jd015788
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1029/2011jd015788
+  n_authors: 3
+  positions:
+    0000-0002-0117-3486: 1
+  date: '2011-01-01'
+- title: Characterizing the variability and extremes of the stratospheric polar vortices
+    using 2D moment analysis
+  authors:
+  - D.M. Mitchell
+  - A.J. Charlton-Perez
+  - L.J. Gray
+  journal: Journal of the Atmospheric Sciences
+  year: 2011
+  doi: 10.1175/2010jas3555.1
+  orcids:
+  - 0000-0002-0117-3486
+  link: https://doi.org/10.1175/2010jas3555.1
+  n_authors: 3
+  positions:
+    0000-0002-0117-3486: 1
+  date: '2011-01-01'
